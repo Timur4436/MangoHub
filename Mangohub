@@ -1,0 +1,389 @@
+local Mango_hub = Instance.new("ScreenGui")
+Mango_hub.Name = "Mango hub"
+Mango_hub.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+Mango_hub.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local Frame23 = Instance.new("Frame")
+Frame23.Name = "Frame23"
+Frame23.Position = UDim2.new(0.649062, 0, 0.0721271, 0)
+Frame23.Size = UDim2.new(0, 489, 0, 463)
+Frame23.BackgroundColor3 = Color3.new(0.94902, 1, 0)
+Frame23.BorderSizePixel = 100
+Frame23.BorderColor3 = Color3.new(0, 0, 0)
+Frame23.Parent = Mango_hub
+
+local TextButton = Instance.new("TextButton")
+TextButton.Name = "TextButton"
+TextButton.Position = UDim2.new(0.201549, 0, 0.328184, 0)
+TextButton.Size = UDim2.new(0, 356, 0, 40)
+TextButton.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton.BorderSizePixel = 0
+TextButton.BorderColor3 = Color3.new(0, 0, 0)
+TextButton.Text = "Fly"
+TextButton.TextColor3 = Color3.new(0, 0, 0)
+TextButton.TextSize = 14
+TextButton.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton.TextScaled = true
+TextButton.TextWrapped = true
+TextButton.Parent = Frame23
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+
+UICorner.Parent = TextButton
+
+local TextButton2 = Instance.new("TextButton")
+TextButton2.Name = "TextButton"
+TextButton2.Position = UDim2.new(0.201549, 0, 0.454917, 0)
+TextButton2.Size = UDim2.new(0, 356, 0, 40)
+TextButton2.BackgroundColor3 = Color3.new(1, 0.588235, 0.0117647)
+TextButton2.BorderSizePixel = 0
+TextButton2.BorderColor3 = Color3.new(0, 0, 0)
+TextButton2.Text = "Noclip"
+TextButton2.TextColor3 = Color3.new(0, 0, 0)
+TextButton2.TextSize = 14
+TextButton2.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton2.TextScaled = true
+TextButton2.TextWrapped = true
+TextButton2.Parent = Frame23
+
+local UICorner2 = Instance.new("UICorner")
+UICorner2.Name = "UICorner"
+
+UICorner2.Parent = TextButton2
+
+local TextButton3 = Instance.new("TextButton")
+TextButton3.Name = "TextButton"
+TextButton3.Position = UDim2.new(0.201549, 0, 0.591913, 0)
+TextButton3.Size = UDim2.new(0, 356, 0, 40)
+TextButton3.BackgroundColor3 = Color3.new(1, 0.537255, 0.0117647)
+TextButton3.BorderSizePixel = 0
+TextButton3.BorderColor3 = Color3.new(0, 0, 0)
+TextButton3.Text = "High jump"
+TextButton3.TextColor3 = Color3.new(0, 0, 0)
+TextButton3.TextSize = 14
+TextButton3.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton3.TextScaled = true
+TextButton3.TextWrapped = true
+TextButton3.Parent = Frame23
+
+local Gravity_Script = Instance.new("Script")
+Gravity_Script.Name = "Gravity Script"
+
+Gravity_Script.Parent = TextButton3
+
+local UICorner3 = Instance.new("UICorner")
+UICorner3.Name = "UICorner"
+
+UICorner3.Parent = TextButton3
+
+local TextLabel = Instance.new("TextLabel")
+TextLabel.Name = "TextLabel"
+TextLabel.Position = UDim2.new(0.259677, 0, 0, 0)
+TextLabel.Size = UDim2.new(0, 180, 0, 86)
+TextLabel.BackgroundColor3 = Color3.new(0.0117647, 0.835294, 1)
+TextLabel.BackgroundTransparency = 0.9399999976158142
+TextLabel.BorderSizePixel = 0
+TextLabel.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel.ZIndex = 2
+TextLabel.Transparency = 0.9399999976158142
+TextLabel.Text = "Mango"
+TextLabel.TextColor3 = Color3.new(0, 0, 0)
+TextLabel.TextSize = 14
+TextLabel.FontFace = Font.new("rbxasset://fonts/families/Zekton.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel.TextScaled = true
+TextLabel.TextWrapped = true
+TextLabel.Parent = Frame23
+
+local UICorner4 = Instance.new("UICorner")
+UICorner4.Name = "UICorner"
+UICorner4.CornerRadius = UDim.new(0, 20)
+UICorner4.Parent = Frame23
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Name = "UIStroke"
+UIStroke.Color = Color3.new(1, 0.466667, 0)
+UIStroke.Thickness = 14
+UIStroke.Parent = Frame23
+
+local TextLabel2 = Instance.new("TextLabel")
+TextLabel2.Name = "TextLabel"
+TextLabel2.Position = UDim2.new(0.539518, 0, 0.0228811, 0)
+TextLabel2.Size = UDim2.new(0, 190, 0, 69)
+TextLabel2.BackgroundColor3 = Color3.new(0.0117647, 0.835294, 1)
+TextLabel2.BackgroundTransparency = 0.9399999976158142
+TextLabel2.BorderSizePixel = 0
+TextLabel2.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel2.ZIndex = 2
+TextLabel2.Transparency = 0.9399999976158142
+TextLabel2.Text = "Hub"
+TextLabel2.TextColor3 = Color3.new(0.619608, 0.258824, 0)
+TextLabel2.TextSize = 14
+TextLabel2.FontFace = Font.new("rbxasset://fonts/families/Zekton.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel2.TextScaled = true
+TextLabel2.TextWrapped = true
+TextLabel2.Parent = Frame23
+
+local TextLabel3 = Instance.new("TextLabel")
+TextLabel3.Name = "TextLabel"
+TextLabel3.Position = UDim2.new(0.343548, 0, 0.199536, 0)
+TextLabel3.Size = UDim2.new(0, 193, 0, 38)
+TextLabel3.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel3.BackgroundTransparency = 1
+TextLabel3.BorderSizePixel = 0
+TextLabel3.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel3.Transparency = 1
+TextLabel3.Text = "V.1.0.2"
+TextLabel3.TextColor3 = Color3.new(0, 0, 0)
+TextLabel3.TextSize = 14
+TextLabel3.FontFace = Font.new("rbxasset://fonts/families/SpecialElite.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel3.TextScaled = true
+TextLabel3.TextWrapped = true
+TextLabel3.Parent = Frame23
+
+local TextLabel4 = Instance.new("TextLabel")
+TextLabel4.Name = "TextLabel"
+TextLabel4.Position = UDim2.new(0.016129, 0, 0.00928074, 0)
+TextLabel4.Size = UDim2.new(0, 139, 0, 26)
+TextLabel4.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel4.BackgroundTransparency = 1
+TextLabel4.BorderSizePixel = 0
+TextLabel4.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel4.Transparency = 1
+TextLabel4.Text = "By timurgam7"
+TextLabel4.TextColor3 = Color3.new(0, 0, 0)
+TextLabel4.TextSize = 14
+TextLabel4.FontFace = Font.new("rbxasset://fonts/families/SpecialElite.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel4.TextScaled = true
+TextLabel4.TextWrapped = true
+TextLabel4.Parent = Frame23
+
+local GodMode = Instance.new("TextButton")
+GodMode.Name = "GodMode"
+GodMode.Position = UDim2.new(0.199504, 0, 0.706131, 0)
+GodMode.Size = UDim2.new(0.728016, 0, 0.0973242, 0)
+GodMode.BackgroundColor3 = Color3.new(1, 0.54902, 0)
+GodMode.BorderColor3 = Color3.new(0.105882, 0.164706, 0.207843)
+GodMode.Text = "godmode: off"
+GodMode.TextColor3 = Color3.new(0, 0, 0)
+GodMode.TextSize = 14
+GodMode.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+GodMode.TextScaled = true
+GodMode.TextWrapped = true
+GodMode.Parent = Frame23
+
+local UICorner5 = Instance.new("UICorner")
+UICorner5.Name = "UICorner"
+
+UICorner5.Parent = GodMode
+
+local ImageButton = Instance.new("ImageButton")
+ImageButton.Name = "ImageButton"
+ImageButton.Position = UDim2.new(0.873211, 0, 0.00863931, 0)
+ImageButton.Size = UDim2.new(0, 62, 0, 91)
+ImageButton.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageButton.BorderSizePixel = 0
+ImageButton.BorderColor3 = Color3.new(0, 0, 0)
+ImageButton.Image = "rbxassetid://132008631609491"
+ImageButton.Parent = Frame23
+
+local TextButton4 = Instance.new("TextButton")
+TextButton4.Name = "TextButton"
+TextButton4.Position = UDim2.new(0.210267, 0, 0.844383, 0)
+TextButton4.Size = UDim2.new(0, 349, 0, 43)
+TextButton4.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton4.BorderSizePixel = 0
+TextButton4.BorderColor3 = Color3.new(0, 0, 0)
+TextButton4.Text = "Invisible"
+TextButton4.TextColor3 = Color3.new(0, 0, 0)
+TextButton4.TextSize = 14
+TextButton4.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton4.TextScaled = true
+TextButton4.TextWrapped = true
+TextButton4.Parent = Frame23
+
+local script = Instance.new("Script")
+script.Name = "script"
+
+script.Parent = TextButton4
+
+local UICorner6 = Instance.new("UICorner")
+UICorner6.Name = "UICorner"
+
+UICorner6.Parent = TextButton4
+
+local TextButton5 = Instance.new("TextButton")
+TextButton5.Name = "TextButton"
+TextButton5.Position = UDim2.new(0.461263, 0, 0.954534, 0)
+TextButton5.Size = UDim2.new(0, 77, 0, 28)
+TextButton5.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton5.BorderSizePixel = 0
+TextButton5.BorderColor3 = Color3.new(0, 0, 0)
+TextButton5.Text = "visible"
+TextButton5.TextColor3 = Color3.new(0, 0, 0)
+TextButton5.TextSize = 14
+TextButton5.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton5.TextScaled = true
+TextButton5.TextWrapped = true
+TextButton5.Parent = Frame23
+
+local script2 = Instance.new("Script")
+script2.Name = "script"
+
+script2.Parent = TextButton5
+
+local script3 = Instance.new("Script")
+script3.Name = "script"
+
+script3.Parent = TextButton5
+
+local UICorner7 = Instance.new("UICorner")
+UICorner7.Name = "UICorner"
+
+UICorner7.Parent = TextButton5
+
+local TextButton6 = Instance.new("TextButton")
+TextButton6.Name = "TextButton"
+TextButton6.Position = UDim2.new(0.18763, 0, 0.0831296, 0)
+TextButton6.Size = UDim2.new(0, -102, 0, 81)
+TextButton6.BackgroundColor3 = Color3.new(1, 1, 0.0313726)
+TextButton6.BorderSizePixel = 0
+TextButton6.BorderColor3 = Color3.new(0, 0, 0)
+TextButton6.Text = "."
+TextButton6.TextColor3 = Color3.new(0, 0, 0)
+TextButton6.TextSize = 14
+TextButton6.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton6.Parent = Mango_hub
+
+local ImageLabel = Instance.new("ImageLabel")
+ImageLabel.Name = "ImageLabel"
+ImageLabel.Position = UDim2.new(0.116053, 0, 0.0293399, 0)
+ImageLabel.Size = UDim2.new(0, 84, 0, 78)
+ImageLabel.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel.Image = "rbxassetid://117078130894295"
+ImageLabel.ImageColor3 = Color3.new(0.960784, 1, 0.25098)
+ImageLabel.Parent = TextButton6
+
+local UICorner8 = Instance.new("UICorner")
+UICorner8.Name = "UICorner"
+UICorner8.CornerRadius = UDim.new(0, 20)
+UICorner8.Parent = ImageLabel
+
+local ClickDetector = Instance.new("ClickDetector")
+ClickDetector.Name = "ClickDetector"
+
+ClickDetector.Parent = ImageLabel
+
+local UICorner9 = Instance.new("UICorner")
+UICorner9.Name = "UICorner"
+UICorner9.CornerRadius = UDim.new(0, 20)
+UICorner9.Parent = TextButton6
+
+local framesped = Instance.new("Frame")
+framesped.Name = "framesped"
+framesped.Position = UDim2.new(0.716391, 0, 0.758173, 0)
+framesped.Size = UDim2.new(0, 311, 0, 141)
+framesped.BackgroundColor3 = Color3.new(0.952941, 1, 0.027451)
+framesped.BorderSizePixel = 0
+framesped.BorderColor3 = Color3.new(0, 0, 0)
+framesped.Parent = Mango_hub
+
+local Title = Instance.new("TextLabel")
+Title.Name = "Title"
+Title.Size = UDim2.new(0, 311, 0, 36)
+Title.BackgroundColor3 = Color3.new(1, 0.427451, 0.0431373)
+Title.BorderSizePixel = 0
+Title.BorderColor3 = Color3.new(0, 0, 0)
+Title.Text = "Speed ​​by Mangohub"
+Title.TextColor3 = Color3.new(0, 0, 0)
+Title.TextSize = 14
+Title.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+Title.TextScaled = true
+Title.TextWrapped = true
+Title.Parent = framesped
+
+local UICorner10 = Instance.new("UICorner")
+UICorner10.Name = "UICorner"
+
+UICorner10.Parent = Title
+
+local RunSpeed = Instance.new("TextBox")
+RunSpeed.Name = "RunSpeed"
+RunSpeed.Position = UDim2.new(0.0245715, 0, 0.339944, 0)
+RunSpeed.Size = UDim2.new(0, 204, 0, 37)
+RunSpeed.BackgroundColor3 = Color3.new(0.992157, 0.505882, 0.0784314)
+RunSpeed.BorderSizePixel = 0
+RunSpeed.BorderColor3 = Color3.new(0, 0, 0)
+RunSpeed.Text = ""
+RunSpeed.TextColor3 = Color3.new(0.309804, 0.196078, 0.0117647)
+RunSpeed.TextSize = 14
+RunSpeed.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+RunSpeed.TextScaled = true
+RunSpeed.TextWrapped = true
+RunSpeed.PlaceholderText = "Enter the speed here"
+RunSpeed.PlaceholderColor3 = Color3.new(0, 0, 0)
+RunSpeed.Parent = framesped
+
+local ChangeSpeed = Instance.new("TextButton")
+ChangeSpeed.Name = "ChangeSpeed"
+ChangeSpeed.Position = UDim2.new(0.0245699, 0, 0.754717, 0)
+ChangeSpeed.Size = UDim2.new(0, 153, 0, 23)
+ChangeSpeed.BackgroundColor3 = Color3.new(1, 0.54902, 0.0980392)
+ChangeSpeed.BorderSizePixel = 0
+ChangeSpeed.BorderColor3 = Color3.new(0, 0, 0)
+ChangeSpeed.Text = "Change Speed"
+ChangeSpeed.TextColor3 = Color3.new(0, 0, 0)
+ChangeSpeed.TextSize = 14
+ChangeSpeed.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+ChangeSpeed.TextScaled = true
+ChangeSpeed.TextWrapped = true
+ChangeSpeed.Parent = framesped
+
+local Clear = Instance.new("TextButton")
+Clear.Name = "Clear"
+Clear.Position = UDim2.new(0.726608, 0, 0.754717, 0)
+Clear.Size = UDim2.new(0, 71, 0, 23)
+Clear.BackgroundColor3 = Color3.new(1, 0.537255, 0.0745098)
+Clear.BorderSizePixel = 0
+Clear.BorderColor3 = Color3.new(0, 0, 0)
+Clear.Text = "Clear"
+Clear.TextColor3 = Color3.new(0, 0, 0)
+Clear.TextSize = 14
+Clear.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+Clear.TextScaled = true
+Clear.TextWrapped = true
+Clear.Parent = framesped
+
+local NormalSpeed = Instance.new("TextButton")
+NormalSpeed.Name = "NormalSpeed"
+NormalSpeed.Position = UDim2.new(0.784351, 0, 0.402596, 0)
+NormalSpeed.Size = UDim2.new(0, 53, 0, 28)
+NormalSpeed.BackgroundColor3 = Color3.new(1, 0.643137, 0.0666667)
+NormalSpeed.BorderSizePixel = 0
+NormalSpeed.BorderColor3 = Color3.new(0, 0, 0)
+NormalSpeed.Text = "Normal Speed"
+NormalSpeed.TextColor3 = Color3.new(0, 0, 0)
+NormalSpeed.TextSize = 14
+NormalSpeed.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+NormalSpeed.TextScaled = true
+NormalSpeed.TextWrapped = true
+NormalSpeed.Parent = framesped
+
+local UICorner11 = Instance.new("UICorner")
+UICorner11.Name = "UICorner"
+
+UICorner11.Parent = framesped
+
+local UIStroke2 = Instance.new("UIStroke")
+UIStroke2.Name = "UIStroke"
+UIStroke2.Color = Color3.new(1, 0.572549, 0.0470588)
+UIStroke2.Thickness = 5
+UIStroke2.Parent = framesped
+
+local Script = Instance.new("Script")
+Script.Name = "Script"
+
+Script.Parent = Mango_hub
+
